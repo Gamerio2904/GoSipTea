@@ -87,8 +87,8 @@ const GOSIP = {
     {
       id: "teebomben",
       name: "TeeBombe",
-      tagline: "Unsere USP: Tee in der Zuckerhülle",
-      desc: "Die TeeBombe ist unser Marken-USP: Tee- oder Getränkepulver in einer Hülle aus gepresstem Bio-Zucker. In heißem Wasser aufgelöst entsteht eine volle Tasse – ganz ohne Löffeln und ohne zusätzliche Süße.",
+      tagline: "Tee in der Zuckerhülle",
+      desc: "Tee- oder Getränkepulver in einer Hülle aus gepresstem Bio-Zucker. In heißem Wasser aufgelöst entsteht eine volle Tasse – ganz ohne Löffeln und ohne zusätzliche Süße.",
       img: "assets/img/teabomben/chai-latte-offen.jpg",
       img2: "assets/img/teabomben/matcha.jpg",
       landing: ""
@@ -513,7 +513,7 @@ const GOSIP = {
       img2: "assets/img/teas2/winter-tee-set.jpg"
     },
 
-    /* --- TeeBomben (USP) ---------------------------------------------- */
+    /* --- TeeBombe ---------------------------------------------- */
     {
       id: "teebombe-chai-latte",
       name: "TeeBombe Chai Latte",
@@ -524,7 +524,7 @@ const GOSIP = {
       intensity: 2,
       tastes: ["würzig", "mild"],
       notes: "Zimt, Kardamom, weiche Milchwärme, feiner Chai-Abgang",
-      desc: "Chai Latte ohne Löffel, ohne Waage, ohne zusätzlichen Zucker. Die Hülle aus gepresstem Bio-Zucker umschließt das komplette Chai-Latte-Pulver und löst sich in der heißen Tasse in zwei bis drei Minuten auf, während würziger Chai mit weicher Milchwärme frei wird. Gewürze verteilen sich gleichmäßig, Klümpchenrühren entfällt, und die Süße kommt ausschließlich aus der Hülle. Handgefertigt in kleiner Auflage und plastikfrei in der Kartonverpackung ist die TeeBombe unser Marken-USP und der schnellste Weg zu einer vollen Tasse Chai.",
+      desc: "Chai Latte ohne Löffel, ohne Waage, ohne zusätzlichen Zucker. Die Hülle aus gepresstem Bio-Zucker umschließt das komplette Chai-Latte-Pulver und löst sich in der heißen Tasse in zwei bis drei Minuten auf, während würziger Chai mit weicher Milchwärme frei wird. Gewürze verteilen sich gleichmäßig, Klümpchenrühren entfällt, und die Süße kommt ausschließlich aus der Hülle. Handgefertigt in kleiner Auflage und plastikfrei in der Kartonverpackung ist die TeeBombe der schnellste Weg zu einer vollen Tasse Chai.",
       ingredients: ["Hülle aus gepresstem Bio-Zucker", "Chai-Latte-Pulver (Schwarztee-Extrakt, Milchpulver, Zimt, Kardamom, Ingwer)"],
       brew: { temp: "85–90 °C", time: "2–3 Min. auflösen", amount: "1 Bombe pro großer Tasse (ca. 400 ml)" },
       origin: "Handgefertigt in kleiner Auflage · Konzept aus dem GoSipTea Atelier",
