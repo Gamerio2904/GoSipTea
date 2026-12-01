@@ -59,7 +59,7 @@ const GOSIP = {
     },
     {
       id: "spezialitaeten",
-      name: "Tee-Spezialitäten",
+      name: "Tee-Spezialität",
       tagline: "Oolong & Matcha für Entdecker",
       desc: "Handgerollte Oolongs und Steinmühle-Matcha: besondere Tees für alle, die tiefer eintauchen möchten.",
       img: "assets/img/teas/midnight-oolong.jpg",
@@ -77,7 +77,7 @@ const GOSIP = {
     },
     {
       id: "sets",
-      name: "Probierpakete & Geschenksets",
+      name: "Probierpaket & Geschenkset",
       tagline: "Zum Kennenlernen & Verschenken",
       desc: "Vom Festtags-Probierpaket bis zum Tee-Adventskalender: sorgfältig zusammengestellte Sets für gemeinsame Teemomente.",
       img: "assets/img/new/geschenkset.jpg",
@@ -86,7 +86,7 @@ const GOSIP = {
     },
     {
       id: "teebomben",
-      name: "TeeBomben",
+      name: "TeeBombe",
       tagline: "Unsere USP: Tee in der Zuckerhülle",
       desc: "Die TeeBombe ist unser Marken-USP: Tee- oder Getränkepulver in einer Hülle aus gepresstem Bio-Zucker. In heißem Wasser aufgelöst entsteht eine volle Tasse – ganz ohne Löffeln und ohne zusätzliche Süße.",
       img: "assets/img/teabomben/chai-latte-offen.jpg",
@@ -409,7 +409,7 @@ const GOSIP = {
       img2: "assets/img/teas2/zimtstern-chai.jpg"
     },
 
-    /* --- Tee-Spezialitäten ------------------------------------------------ */
+    /* --- Tee-Spezialität ------------------------------------------------ */
     {
       id: "midnight-oolong",
       name: "Midnight Oolong",
