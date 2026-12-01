@@ -479,7 +479,7 @@ img.logo__mark { width: 40px; height: 40px; border-radius: 50%; object-fit: cove
 .split--rev .split__media { order: 2; }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; } .split--rev .split__media { order: 0; } }
 .split__media { position: relative; }
-.split__media img { border-radius: var(--radius-l); box-shadow: var(--shadow-m); width: 100%; object-fit: cover; }
+.split__media img { border-radius: var(--radius-l); box-shadow: var(--shadow-m); width: 100%; height: auto; object-fit: cover; }
 .split__media-frame { position: relative; }
 .split__media-frame::before {
   content: ""; position: absolute; inset: 18px -18px -18px 18px; border-radius: var(--radius-l);
@@ -628,7 +628,7 @@ img.logo__mark { width: 40px; height: 40px; border-radius: 50%; object-fit: cove
 .detail { display: grid; grid-template-columns: 1.02fr 0.98fr; gap: clamp(30px, 5vw, 70px); align-items: start; padding-top: 34px; }
 @media (max-width: 900px) { .detail { grid-template-columns: 1fr; } }
 .detail__media { position: relative; }
-.detail__media img { border-radius: var(--radius-l); box-shadow: var(--shadow-m); width: 100%; aspect-ratio: 1/1; object-fit: cover; }
+.detail__media img { border-radius: var(--radius-l); box-shadow: var(--shadow-m); width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; }
 .detail__cat { font-size: 0.78rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--brand-ink); margin-bottom: 10px; display: inline-block; }
 .detail h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 10px; }
 .detail__notes { font-family: var(--font-display); font-style: italic; color: var(--ink-soft); font-size: 1.08rem; margin-bottom: 18px; }
@@ -894,42 +894,3 @@ html[data-theme="dark"] body.christmas {
   .tb-grid { grid-template-columns: 1fr; }
   .tb-media__inset { right: 6px; bottom: -20px; width: 42%; }
 }
-
-/* ---------- 33. Landing-Redesign: Split-Hero, Stats-Band, Marquee ---------------------------------------------- */
-.hero--split { position: relative; background: linear-gradient(165deg, #faf6ef 0%, #f3ecdf 52%, #eee2cd 100%); overflow: hidden; }
-.hero--split::before { content: ""; position: absolute; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(closest-side, rgba(192,116,60,0.16), transparent); top: -160px; right: -140px; }
-.hero--split::after { content: ""; position: absolute; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(closest-side, rgba(62,92,69,0.12), transparent); bottom: -160px; left: -120px; }
-.hero--split__grid { position: relative; z-index: 2; display: grid; grid-template-columns: 1.02fr 0.98fr; gap: clamp(32px, 5vw, 64px); align-items: center; padding: clamp(52px, 7.5vw, 100px) 0; }
-.hero__eyebrow--dark { display: inline-flex; padding: 8px 16px; border-radius: 999px; border: 1.5px solid rgba(192,116,60,0.45); color: #a85a28; background: rgba(255,255,255,0.55); }
-.hero--split .hero__title { color: var(--ink); margin: 20px 0 16px; }
-.hero--split .hero__title em { color: var(--accent); }
-.hero__sub--dark { color: var(--ink-soft); max-width: 560px; }
-.hero__mini--dark { color: var(--accent); }
-.hero__mini--dark svg { color: var(--accent); }
-.hero__chips--dark { margin-top: 30px; }
-.hero--split .hero__chip { color: var(--ink-soft); }
-.hero--split .hero__chip svg { color: var(--brand); }
-.hero--split__media { position: relative; }
-.hero-card { position: relative; transform: rotate(1.4deg); }
-.hero-card img { width: 100%; display: block; border-radius: var(--radius-l); box-shadow: var(--shadow-l); }
-.hero-card__badge { position: absolute; top: 20px; left: -14px; background: var(--accent); color: #fff; font-weight: 700; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 9px 16px; border-radius: 999px; box-shadow: var(--shadow-m); }
-.hero-float { position: absolute; display: inline-flex; align-items: center; gap: 9px; background: rgba(255,255,255,0.94); border-radius: 999px; padding: 11px 17px; font-weight: 600; font-size: 0.88rem; color: var(--ink); box-shadow: var(--shadow-m); animation: heroFloaty 5.5s ease-in-out infinite; }
-.hero-float svg { width: 16px; height: 16px; color: var(--brand); }
-.hero-float--a { top: 36%; left: -26px; }
-.hero-float--b { bottom: 30px; right: -16px; animation-delay: 1.4s; }
-@keyframes heroFloaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-@media (max-width: 900px) { .hero--split__grid { grid-template-columns: 1fr; padding: 44px 0 56px; } .hero--split__media { max-width: 460px; margin: 14px auto 0; width: 100%; } .hero-card { transform: none; } .hero-float--a { left: -6px; top: 24%; } .hero-float--b { right: -6px; } }
-.stat-band { background: var(--brand); color: #fff; }
-.stat-band__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding: 32px 0; }
-.stat { text-align: center; display: grid; gap: 5px; }
-.stat b { font-family: var(--font-display); font-size: clamp(1.9rem, 3.4vw, 2.7rem); font-weight: 560; color: #ecd9b8; line-height: 1; }
-.stat span { font-size: 0.85rem; color: rgba(255,255,255,0.82); }
-@media (max-width: 760px) { .stat-band__grid { grid-template-columns: repeat(2, 1fr); gap: 24px 12px; padding: 26px 0; } }
-.marquee { overflow: hidden; border-block: 1px solid var(--line); background: var(--bg-alt); padding: 15px 0; user-select: none; }
-.marquee__track { display: flex; width: max-content; animation: marqueeMove 38s linear infinite; }
-.marquee:hover .marquee__track { animation-play-state: paused; }
-.marquee__group { display: inline-flex; align-items: center; gap: 46px; padding-right: 46px; }
-.marquee__note { display: inline-flex; align-items: center; gap: 46px; font-family: var(--font-display); font-style: italic; font-size: 1.12rem; color: var(--ink-faint); white-space: nowrap; }
-.marquee__dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); display: inline-block; flex: none; }
-@keyframes marqueeMove { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } .hero-float { animation: none; } }
