@@ -552,7 +552,7 @@ const GOSIP = {
       persona: null,
       badge: "Neu",
       img: "assets/img/teabomben/matcha.jpg",
-      img2: "assets/img/teabomben/matcha-protein.jpg"
+      img2: "assets/img/teabomben/in-tasse.jpg"
     },
     {
       id: "teebombe-chai-latte-protein",
@@ -592,7 +592,7 @@ const GOSIP = {
       persona: null,
       badge: "Neu",
       img: "assets/img/teabomben/matcha-protein.jpg",
-      img2: "assets/img/teabomben/matcha.jpg"
+      img2: "assets/img/teabomben/in-tasse.jpg"
     }
   ]
 };

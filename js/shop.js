@@ -238,6 +238,27 @@
     document.getElementById("detail-price").textContent = GOSIP.eur(p.price);
     document.getElementById("detail-size").textContent = p.size;
     document.getElementById("detail-desc").textContent = p.desc;
+
+    /* TeeBombe-Detail: 3-Schritte-Erklärung + weitere Sorten (eigenständiges Produkt) */
+    if (p.cat === "teebomben") {
+      var descEl = document.getElementById("detail-desc");
+      if (descEl && !document.getElementById("tb-steps-detail")) {
+        var tb = document.createElement("div");
+        tb.id = "tb-steps-detail";
+        tb.className = "tb-steps--detail";
+        tb.innerHTML =
+          '<p class="tb-steps__title">So funktioniert die TeeBombe</p>' +
+          '<ol class="tb-steps">' +
+          '<li><span>1</span><b>Einwerfen</b><p>Lege eine Bombe in eine große Tasse (ca. 400 ml) mit heißem Wasser.</p></li>' +
+          '<li><span>2</span><b>Auflösen</b><p>In 2–3 Minuten öffnet sich die Hülle, das Pulver verteilt sich gleichmäßig.</p></li>' +
+          '<li><span>3</span><b>Genießen</b><p>Volle Tasse – die Süße kommt ausschließlich aus der Zuckerhülle.</p></li>' +
+          '</ol>';
+        descEl.after(tb);
+      }
+    } else {
+      var oldTb = document.getElementById("tb-steps-detail");
+      if (oldTb) oldTb.remove();
+    }
     document.getElementById("detail-add").setAttribute("data-add", p.id);
 
     /* Specs */
