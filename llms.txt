@@ -15,19 +15,19 @@ Die Süße kommt ausschließlich aus der Hülle.
 
 ## Sorten (je Packung 2 Bomben)
 
-- TeeBombe Chai Latte — 4,90 € — Zimt, Kardamom, weiche Milchwärme (https://gamerio2904.github.io/GoSipTea/teebombe-chai-latte.html)
-- TeeBombe Matcha — 5,20 € — Umami, frisch grasig, hellgrüner Schaum (https://gamerio2904.github.io/GoSipTea/teebombe-matcha.html)
-- TeeBombe Chai Latte Protein — 5,50 € — Chai-Würze mit pflanzlichem Erbsenprotein (https://gamerio2904.github.io/GoSipTea/teebombe-chai-latte-protein.html)
-- TeeBombe Matcha Protein — 5,80 € — Umami-Matcha mit Protein-Fülle (https://gamerio2904.github.io/GoSipTea/teebombe-matcha-protein.html)
+- TeeBombe Chai Latte — 4,90 € — Zimt, Kardamom, weiche Milchwärme (https://gosiptea.duckdns.org/teebombe-chai-latte.html)
+- TeeBombe Matcha — 5,20 € — Umami, frisch grasig, hellgrüner Schaum (https://gosiptea.duckdns.org/teebombe-matcha.html)
+- TeeBombe Chai Latte Protein — 5,50 € — Chai-Würze mit pflanzlichem Erbsenprotein (https://gosiptea.duckdns.org/teebombe-chai-latte-protein.html)
+- TeeBombe Matcha Protein — 5,80 € — Umami-Matcha mit Protein-Fülle (https://gosiptea.duckdns.org/teebombe-matcha-protein.html)
 
 ## Wichtige Seiten
 
-- Teebomben-Landingpage (Definition, Funktion, Zubereitung, FAQ): https://gamerio2904.github.io/GoSipTea/teebomben.html
-- Sortiment (24 Tees in 9 Kategorien): https://gamerio2904.github.io/GoSipTea/sortiment.html
-- Winter Edition (Tee-Adventskalender 2026): https://gamerio2904.github.io/GoSipTea/christmas/index.html
-- Über uns: https://gamerio2904.github.io/GoSipTea/ueber-uns.html
-- Nachhaltigkeit & Qualität: https://gamerio2904.github.io/GoSipTea/nachhaltigkeit.html
-- Sip & Talk (Blog): https://gamerio2904.github.io/GoSipTea/sip-talk.html
+- Teebomben-Landingpage (Definition, Funktion, Zubereitung, FAQ): https://gosiptea.duckdns.org/teebomben.html
+- Sortiment (24 Tees in 9 Kategorien): https://gosiptea.duckdns.org/sortiment.html
+- Winter Edition (Tee-Adventskalender 2026): https://gosiptea.duckdns.org/christmas/index.html
+- Über uns: https://gosiptea.duckdns.org/ueber-uns.html
+- Nachhaltigkeit & Qualität: https://gosiptea.duckdns.org/nachhaltigkeit.html
+- Sip & Talk (Blog): https://gosiptea.duckdns.org/sip-talk.html
 
 ## Ehrlichkeits-Hinweis
 

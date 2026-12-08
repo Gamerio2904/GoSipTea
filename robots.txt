@@ -22,4 +22,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://gamerio2904.github.io/GoSipTea/sitemap.xml
+Sitemap: https://gosiptea.duckdns.org/sitemap.xml
