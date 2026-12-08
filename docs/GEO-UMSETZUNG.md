@@ -82,3 +82,28 @@
   und Repräsentation; Server-Logs sind auf GitHub Pages nicht einsehbar.
 - Search Console / Bing Webmaster: Sitemap-Submission manuell empfohlen (Zugangsdaten liegen
   außerhalb dieses Auftrags).
+
+## Seobility-Audit (08.12., Startseite) — Befunde & Fixes
+
+Audit-Screenshot-Ergebnisse (Score 71%, „Links 35%") aufgenommen und behoben; Validierung auf
+**93 Checks / 0 Fehler** erweitert (inkl. „keine dynamischen internen Links", H1-/Desc-Längen,
+Desc-Wort-Abgleich, Kategorieseiten-Checks). Build + Mobile-QA 390px: overflow-frei.
+
+| Seobility-Befund | Schwere | Fix |
+|---|---|---|
+| Interne Links mit dynamischen URL-Parametern (`sortiment.html?cat=…`) | **kritisch** | **6 neue statische Kategorie-Landingpages** (kraeutertee, gruentee, chai, spezialitaeten, specials, sets — jeweils mit Empfehlungs-Block, Tee-Finder-CTA, ItemList-CollectPage-Schema); alle Nav-/Footer-/Karten-/Christmas-Links umgestellt. Startseite jetzt **0** param-Links |
+| Meta-Description zu lang (1363 px > 990 px) | orange | Index-Desc 247 → **157 Zeichen**, Wörter mit sichtbarem Text abgeglichen (automatisierter Check: alle Desc-Wörter im Seitentext) |
+| H1 zu kurz (18 Zeichen) | orange | „Tee, der verbindet." → **„Tee, der verbindet: Bio-Tee & die TeeBombe"** (42 Zeichen) |
+| Wörter aus Beschreibung/H1 nicht im Text | orange | Desc-Wort-Abgleich-Check eingeführt; Desc formuliert nur Wörter, die auf der Seite stehen |
+| Verhältnis Überschriften zu Text | orange | Footer h4 → p.footer__title (−3), Kategorien-Karten h3 → p.cat-card__name (−9); H1/H2-Struktur unverändert |
+| Christmas-Subpage: `?cat=`-Links + CSS `?v=14` | (Folge-Fix) | christmas/index.html auf teebomben.html & Co. umgestellt, v15 |
+
+**Bewusst offen (dokumentiert):**
+- `produkt.html?id=…` bleibt JS-Detailseite für die 20 Nicht-TeeBomben-Produkte (Nav whitelist im
+  Validator). Roadmap: statische Produktseiten für alle Tees beseitigen auch diese Links.
+- „Subdomain"-Hinweis (duckdns.org) + fehlende Backlinks sind Code-unabhängig: eigentliche Lösung
+  ist eine echte Domain (z. B. gosiptea.de) und echte Verlinkungen (HHN-Projektseiten, Prof-Website,
+  Partner-Erwähnungen) — für den Demo-Shop nicht umsetzbar.
+- „Bold-Tags"-Mini-Hinweis (Anteil fett markierten Texts): bewusst nicht synthetisch aufgedickert.
+- Bewertung „zu viele CSS/JS-Ressourcen": die 5 Skripte sind bewusste Trennung (products/cart/shop/
+  tea-finder/main) — für ein Lernprojekt vertretbar, kombinieren später möglich.

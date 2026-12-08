@@ -572,7 +572,7 @@ img.logo__mark { width: 40px; height: 40px; border-radius: 50%; object-fit: cove
 .footer .logo { color: #fff; }
 .footer .logo__mark { color: #9dbb95; }
 .footer__claim { font-size: 0.95rem; color: #b9b5a5; max-width: 300px; margin: 14px 0 20px; }
-.footer h4 { font-family: var(--font-body); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #9aa694; margin-bottom: 16px; }
+.footer h4, .footer .footer__title { font-family: var(--font-body); font-size: 0.8rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #9aa694; margin-bottom: 16px; }
 .footer ul { display: grid; gap: 10px; }
 .footer li a { color: #d8d5c6; font-size: 0.93rem; }
 .footer__demo {
