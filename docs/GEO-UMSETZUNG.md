@@ -107,3 +107,42 @@ Desc-Wort-Abgleich, Kategorieseiten-Checks). Build + Mobile-QA 390px: overflow-f
 - „Bold-Tags"-Mini-Hinweis (Anteil fett markierten Texts): bewusst nicht synthetisch aufgedickert.
 - Bewertung „zu viele CSS/JS-Ressourcen": die 5 Skripte sind bewusste Trennung (products/cart/shop/
   tea-finder/main) — für ein Lernprojekt vertretbar, kombinieren später möglich.
+
+## Seobility-Audit (08.12., Startseite) — Befunde & Fixes
+
+Audit-Screenshots (Score 71 %, „Links 35 %") ausgewertet; Validierung auf 94 Checks / 0 Fehler
+erweitert (u. a. „keine dynamischen internen Links", H1-/Desc-Längen, Desc-Wort-Abgleich).
+
+| Seobility-Befund | Schwere | Fix |
+|---|---|---|
+| Interne Links mit dynamischen URL-Parametern (`sortiment.html?cat=…`) | **kritisch** | **6 neue statische Kategorie-Landingpages** (kraeutertee, gruentee, chai, spezialitaeten, specials, sets — mit Empfehlungs-Block, Tee-Finder-CTA, CollectionPage+ItemList-Schema); alle Nav-/Footer-/Karten-/Christmas-Links umgestellt. Startseite jetzt **0** param-Links |
+| Meta-Description zu lang (1363 px > 990 px) | orange | Index-Desc 247 → **157 Zeichen**, Wörter mit sichtbarem Text abgeglichen (automatisierter Check) |
+| H1 zu kurz (18 Zeichen) | orange | „Tee, der verbindet." → **„Tee, der verbindet: Bio-Tee & die TeeBombe"** (42 Zeichen) |
+| Wörter aus Beschreibung/H1 nicht im Text | orange | Desc-Wort-Abgleich-Check; Desc formuliert nur Wörter, die auf der Seite stehen |
+| Verhältnis Überschriften zu Text | orange | Footer h4 → p.footer__title (−3), Kategorien-Karten h3 → p.cat-card__name (−9) |
+| Christmas-Subpage: `?cat=`-Links + alte CSS-Version | Folge-Fix | auf statische Kategorieseiten umgestellt, Cache-Version aktualisiert |
+
+**Bewusst offen:** `produkt.html?id=…` bleibt JS-Detailseite für die 20 Nicht-TeeBomben-Produkte
+(Roadmap: statische Produktseiten); „Subdomain"-Hinweis + Backlinks sind Code-unabhängig (echte
+Domain wie gosiptea.de + echte Verlinkungen); Bold-Tags-Hinweis nicht synthetisch aufgedickert;
+die 5 getrennten JS-Dateien sind für ein Lernprojekt vertretbar.
+
+## Mockup-Sync (07./08.12.) — Design-Vorgaben aus den Screenshots
+
+Heatmap-Screenshots ausgewertet (Heatmaps ignoriert), sichtbare Änderungen nachgebaut:
+
+- **Hero**: „Tee-Finder in 30 Sekunden →" als großer grüner Button (`.btn--finder`, Marken-Grün,
+  volle Inhaltsbreite) statt des kleinen Textlinks.
+- **Werte-Sektion**: 4 neue Piktogramme im gefüllten Mockup-Stil (Hände+Blatt / Handschlag+Herz /
+  Lupe+Blatt / Community) + die kürzeren Texte aus dem Bild („100 % biologischer Anbau…",
+  „Faire Partnerschaften…", „Vollständige Rückverfolgbarkeit…", „Gemeinsame Momente…").
+- **Deal-Karte „20 % Rabatt"**: grüne Karte (`.deal-card--green`) mit hellem Button
+  „Tees entdecken →" (statt Ghost); Deals-Lead auf Mockup-Text („…neue Tee-Sorten…").
+- Bereits im Bild-Match (kein Change): Nav-Punkt „Tee-Finder", Quiz-Fragen/-Chips,
+  „Schritt X von 3"-Labels, „zwei Tassen" im Adventskalender-Text.
+- Cache-Version auf `?v=16` gehoben (CSS + JS geändert).
+
+**Lektion für das Team:** „Add files via upload"-Commits mit alten Zip-Inhalten können neueren
+Stand überschreiben. Website-Änderungen daher immer über die Generatoren (`scripts/sitegen/`) +
+Commit/Push laufen lassen, nicht per Zip-Upload — und nach Uploads kurz `geo_validate.py` laufen
+lassen.
