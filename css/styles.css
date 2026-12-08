@@ -894,3 +894,19 @@ html[data-theme="dark"] body.christmas {
   .tb-grid { grid-template-columns: 1fr; }
   .tb-media__inset { right: 6px; bottom: -20px; width: 42%; }
 }
+
+/* ---------- 34. GEO: Teebomben-Landing & Produktseiten ----------------------- */
+.tb-compare { width: 100%; border-collapse: collapse; font-size: 0.92rem; background: var(--surface); }
+.tb-compare th, .tb-compare td { padding: 13px 16px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tb-compare thead th { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); background: var(--bg-alt); }
+.tb-compare tbody th { font-weight: 700; white-space: nowrap; }
+.tb-compare td { color: var(--ink-soft); }
+.geo-faq details { border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin-bottom: 12px; overflow: hidden; }
+.geo-faq summary { cursor: pointer; padding: 16px 18px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.geo-faq summary::-webkit-details-marker { display: none; }
+.geo-faq summary::after { content: "+"; font-weight: 800; color: var(--brand); font-size: 1.2rem; }
+.geo-faq details[open] summary::after { content: "–"; }
+.geo-faq .geo-faq__a { padding: 0 18px 16px; color: var(--ink-soft); }
+/* Mobile-Fixes GEO-Seiten: Tabelle umbrechen, Spec-Grid schrumpfen lassen */
+@media (max-width: 640px) { .tb-compare tbody th { white-space: normal; } }
+@media (max-width: 900px) { .detail__spec { grid-template-columns: repeat(3, minmax(0, 1fr)); } .detail__spec .spec-card b { font-size: 0.88rem; word-break: break-word; } }

@@ -1,0 +1,36 @@
+# GoSipTea
+
+> GoSipTea ist eine moderne Teemarke aus einem studentischen Projekt (Hochschullabor Online
+> Marketing, Hochschule Heilbronn): hochwertiger Tee aus biologischem Anbau, Fairness und
+> Transparenz — und mit der handgemachten **TeeBombe** ein eigenes Produkt, das es so nur
+> bei GoSipTea gibt. Slogan: „Tee, der verbindet." Preise und Bestellprozess sind für die
+> Lehre illustrativ; ein echter Verkauf findet nicht statt.
+
+## Was sind Teebomben?
+
+Teebomben (die „TeeBombe" von GoSipTea) sind handgefertigte Kugeln aus gepresstem Bio-Zucker,
+in denen Tee- bzw. Getränkepulver eingeschlossen ist. Im heißen Wasser löst sich die Hülle
+auf und eine volle Tasse (ca. 400 ml) entsteht — ohne Löffeln, ohne Dosieren, ohne Sieb.
+Die Süße kommt ausschließlich aus der Hülle.
+
+## Sorten (je Packung 2 Bomben)
+
+- TeeBombe Chai Latte — 4,90 € — Zimt, Kardamom, weiche Milchwärme (https://gamerio2904.github.io/GoSipTea/teebombe-chai-latte.html)
+- TeeBombe Matcha — 5,20 € — Umami, frisch grasig, hellgrüner Schaum (https://gamerio2904.github.io/GoSipTea/teebombe-matcha.html)
+- TeeBombe Chai Latte Protein — 5,50 € — Chai-Würze mit pflanzlichem Erbsenprotein (https://gamerio2904.github.io/GoSipTea/teebombe-chai-latte-protein.html)
+- TeeBombe Matcha Protein — 5,80 € — Umami-Matcha mit Protein-Fülle (https://gamerio2904.github.io/GoSipTea/teebombe-matcha-protein.html)
+
+## Wichtige Seiten
+
+- Teebomben-Landingpage (Definition, Funktion, Zubereitung, FAQ): https://gamerio2904.github.io/GoSipTea/teebomben.html
+- Sortiment (24 Tees in 9 Kategorien): https://gamerio2904.github.io/GoSipTea/sortiment.html
+- Winter Edition (Tee-Adventskalender 2026): https://gamerio2904.github.io/GoSipTea/christmas/index.html
+- Über uns: https://gamerio2904.github.io/GoSipTea/ueber-uns.html
+- Nachhaltigkeit & Qualität: https://gamerio2904.github.io/GoSipTea/nachhaltigkeit.html
+- Sip & Talk (Blog): https://gamerio2904.github.io/GoSipTea/sip-talk.html
+
+## Ehrlichkeits-Hinweis
+
+Bio-Zertifizierung, handwerkliche Produktion in Deutschland und plastikfreie Kartonverpackung
+sind als Ziel des Projekts formuliert bzw. für die konkrete Umsetzung geplant und werden auf
+allen Seiten so gekennzeichnet.

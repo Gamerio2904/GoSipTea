@@ -515,7 +515,7 @@ const GOSIP = {
 
     /* --- TeeBombe ---------------------------------------------- */
     {
-      id: "teebombe-chai-latte",
+      id: "teebombe-chai-latte", page: "teebombe-chai-latte.html",
       name: "TeeBombe Chai Latte",
       cat: "teebomben",
       price: 4.9,
@@ -535,7 +535,7 @@ const GOSIP = {
       img2: "assets/img/teabomben/chai-latte-offen.jpg"
     },
     {
-      id: "teebombe-matcha",
+      id: "teebombe-matcha", page: "teebombe-matcha.html",
       name: "TeeBombe Matcha",
       cat: "teebomben",
       price: 5.2,
@@ -555,7 +555,7 @@ const GOSIP = {
       img2: "assets/img/teabomben/matcha-tasse.jpg"
     },
     {
-      id: "teebombe-chai-latte-protein",
+      id: "teebombe-chai-latte-protein", page: "teebombe-chai-latte-protein.html",
       name: "TeeBombe Chai Latte Protein",
       cat: "teebomben",
       price: 5.5,
@@ -575,7 +575,7 @@ const GOSIP = {
       img2: "assets/img/teabomben/chai-latte-offen.jpg"
     },
     {
-      id: "teebombe-matcha-protein",
+      id: "teebombe-matcha-protein", page: "teebombe-matcha-protein.html",
       name: "TeeBombe Matcha Protein",
       cat: "teebomben",
       price: 5.8,

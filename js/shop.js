@@ -23,7 +23,7 @@
   function buildCard(p, opts) {
     opts = opts || {};
     var cat = GOSIP.catById(p.cat);
-    var href = opts.href || (PREFIX + "produkt.html?id=" + encodeURIComponent(p.id));
+    var href = opts.href || p.page || (PREFIX + "produkt.html?id=" + encodeURIComponent(p.id));
     var imgPrefix = opts.imgPrefix !== undefined ? opts.imgPrefix : PREFIX;
     var badge = p.badge
       ? '<span class="p-card__badge' + (p.badge === "Neu" ? " p-card__badge--accent" : "") + '">' + p.badge + "</span>"
