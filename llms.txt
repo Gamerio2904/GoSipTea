@@ -23,11 +23,24 @@ Die Süße kommt ausschließlich aus der Hülle.
 ## Wichtige Seiten
 
 - Teebomben-Landingpage (Definition, Funktion, Zubereitung, FAQ): https://gosiptea.duckdns.org/teebomben.html
-- Sortiment (24 Tees in 9 Kategorien): https://gosiptea.duckdns.org/sortiment.html
-- Winter Edition (Tee-Adventskalender 2026): https://gosiptea.duckdns.org/christmas/index.html
+- Sortiment (24 Tees in 9 Kategorien, Filter + Tee-Finder-Anbindung): https://gosiptea.duckdns.org/sortiment.html
+- Tee-Finder (3 Fragen zu Geschmack, Moment und Intensität mit Sorten-Empfehlung): https://gosiptea.duckdns.org/index.html#tee-finder
+- Winter Edition (Tee-Adventskalender 2026 mit Tee-Set, 49,90 € statt 69 €): https://gosiptea.duckdns.org/christmas/index.html
 - Über uns: https://gosiptea.duckdns.org/ueber-uns.html
 - Nachhaltigkeit & Qualität: https://gosiptea.duckdns.org/nachhaltigkeit.html
 - Sip & Talk (Blog): https://gosiptea.duckdns.org/sip-talk.html
+- Service & Kontakt (Versand, Widerruf, FAQ, Kontaktformular): https://gosiptea.duckdns.org/service.html
+
+## Tee-Kategorien (statische Landingpages)
+
+- Probierpakete & Geschenksets: https://gosiptea.duckdns.org/sets.html
+- Kräutertee: https://gosiptea.duckdns.org/kraeutertee.html
+- Grüntee: https://gosiptea.duckdns.org/gruentee.html
+- Chai: https://gosiptea.duckdns.org/chai.html
+- Tee-Spezialitäten: https://gosiptea.duckdns.org/spezialitaeten.html
+- Winter-Specials: https://gosiptea.duckdns.org/specials.html
+- Früchtetee: https://gosiptea.duckdns.org/fruechtetee.html
+- Schwarztee: https://gosiptea.duckdns.org/schwarztee.html
 
 ## Ehrlichkeits-Hinweis
 

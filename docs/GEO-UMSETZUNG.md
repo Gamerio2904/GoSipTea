@@ -146,3 +146,33 @@ Heatmap-Screenshots ausgewertet (Heatmaps ignoriert), sichtbare Änderungen nach
 Stand überschreiben. Website-Änderungen daher immer über die Generatoren (`scripts/sitegen/`) +
 Commit/Push laufen lassen, nicht per Zip-Upload — und nach Uploads kurz `geo_validate.py` laufen
 lassen.
+
+## Search-Console-Fixes (08.12., Product-Snippets & Domain-Konsistenz)
+
+**1. 4 ungültige Product-Elemente (TeeBombe Chai Latte / Matcha / Matcha Protein / Chai Latte
+Protein, erkannt beim Crawl der Startseite):** Ursache — die Products hingen nested als
+`hasOfferCatalog → Offer → itemOffered → Product` im Organization-Schema und trugen kein eigenes
+`offers`. Behoben: jedes Product trägt jetzt ein vollständiges `offers`-Objekt
+(`@type: Offer`, `price`, `priceCurrency: EUR`, `availability: InStock`,
+`itemCondition: NewCondition`, `url`) — im Index-Catalog und auf den 4 statischen Produktseiten
+(dort zusätzlich `url` auf Product-Ebene). Die Preisangaben sind automatisch mit den Shop-Preisen
+abgeglichen (neuer Validator-Check). Die „abgeschnittene" URL bei TeeBombe Matcha Protein war ein
+Anzeige-Effekt der Search Console — alle URLs sind vollständig (Validator prüft Start/Pfad/Endung
+`.html`); nach dem Fix sollte das Item in der Search Console nach „Seiten validieren" grün werden.
+
+**2. Domain-Konsistenz:** Scan bestätigt — **0** Referenzen auf `gamerio2904.github.io` in
+HTML/JSON-LD/Sitemap/llms.txt/webmanifest; `CNAME` = `gosiptea.duckdns.org`; Canonicals/og:url
+durchgängig auf `https://gosiptea.duckdns.org/`; interne Links sind relativ (domainsafe).
+robots.txt blockiert keine wichtigen Seiten (`Allow: /` für `*`, OAI-SearchBot, ChatGPT-User,
+GPTBot; Sitemap-Zeile auf der Custom Domain), `noindex` nur bewusst auf kasse.html/404.html.
+
+**3. llms.txt aktualisiert:** neu aufgenommen — Tee-Finder, Probierpakete & Geschenksets, die
+8 statischen Kategorie-Landingpages, Service & Kontakt sowie der Adventskalender mit Preisangabe.
+
+**Validierung: 103 Checks / 0 Fehler** (neu: OfferCatalog-Products, embedded offers + URL-
+Vollständigkeit auf Index und 4 Produktseiten, Schema-Preise == Shop-Preise, llms.txt-Abdeckung,
+CNAME).
+
+**Noch manuell in der Search Console (Team):** ① Sitemap `https://gosiptea.duckdns.org/sitemap.xml`
+unter „Sitemaps" eintragen. ② Für die 4 Product-Items „Seiten validieren" anstoßen (Fix ist
+deployed). ③ URL-Prüfung für `/` erneut ausführen.
