@@ -260,7 +260,7 @@ const GOSIP = {
       origin: "Assam-Tal, Nordindien · ausgewählte Gartenpartien",
       cert: ["Bio-Anbau", "Fairtrade-Handel"],
       persona: null,
-      badge: null,
+      badge: "Bestseller",
       img: "assets/img/teas/golden-sunrise.jpg",
       img2: "assets/img/teas2/golden-sunrise.jpg"
     },
@@ -280,7 +280,7 @@ const GOSIP = {
       origin: "Ceylon-Hochland, Sri Lanka · Bergamotte aus Kalabrien",
       cert: ["Bio-Anbau", "Plastikfreie Verpackung"],
       persona: null,
-      badge: null,
+      badge: "Bestseller",
       img: "assets/img/teas/velvet-earl-grey.jpg",
       img2: "assets/img/teas2/velvet-earl-grey.jpg"
     },
@@ -404,7 +404,7 @@ const GOSIP = {
       origin: "Ceylon-Basis, Zimt aus Sri Lanka",
       cert: ["Bio-Anbau", "Plastikfreie Verpackung"],
       persona: null,
-      badge: null,
+      badge: "Bestseller",
       img: "assets/img/xmas/zimtstern-chai.jpg",
       img2: "assets/img/teas2/zimtstern-chai.jpg"
     },
@@ -532,6 +532,7 @@ const GOSIP = {
       persona: null,
       badge: "Neu",
       img: "assets/img/teabomben/chai-latte.jpg",
+      img2: "assets/img/teabomben/chai-latte-offen.jpg",
       img2: "assets/img/teabomben/chai-latte-offen.jpg"
     },
     {
@@ -552,6 +553,7 @@ const GOSIP = {
       persona: null,
       badge: "Neu",
       img: "assets/img/teabomben/matcha.jpg",
+      img2: "assets/img/teabomben/matcha-tasse.jpg",
       img2: "assets/img/teabomben/matcha-tasse.jpg"
     },
     {
@@ -572,6 +574,7 @@ const GOSIP = {
       persona: null,
       badge: "Neu",
       img: "assets/img/teabomben/chai-latte-protein.jpg",
+      img2: "assets/img/teabomben/in-tasse.jpg",
       img2: "assets/img/teabomben/chai-latte-offen.jpg"
     },
     {
@@ -592,6 +595,7 @@ const GOSIP = {
       persona: null,
       badge: "Neu",
       img: "assets/img/teabomben/matcha-protein.jpg",
+      img2: "assets/img/teabomben/in-tasse.jpg",
       img2: "assets/img/teabomben/matcha-tasse.jpg"
     }
   ]

@@ -176,3 +176,20 @@ CNAME).
 **Noch manuell in der Search Console (Team):** ① Sitemap `https://gosiptea.duckdns.org/sitemap.xml`
 unter „Sitemaps" eintragen. ② Für die 4 Product-Items „Seiten validieren" anstoßen (Fix ist
 deployed). ③ URL-Prüfung für `/` erneut ausführen.
+
+## Feedback-Fixes v17 (14.12., Startseite & Teebomben)
+
+Startseite: Hero-Tee-Finder als große grüne Pille (`.btn--finder`, fehlte im CSS); Teebomben-Band im
+Dark-Theme dunkel statt hellgrün (weiße Überschrift unlesbar); Bestseller-Tag jetzt auf allen 4
+Bestseller-Karten (badge-Flag ergänzt); Werte-Icons 72 px und mittig; Deal-Karten-Stile getauscht
+(Tee-Set-Deal grün, 20 %-Rabatt hellgrün, Buttons angepasst); Newsletter-„Danke" erst nach Absenden
+(`.news__ok[hidden]` gegen display:flex-Override). Navigation: Sortiment-Dropdown ohne „entdecken"
+und ohne „(Teebomben)"-Klammer; Specials-Dropdown ohne Adventskalender-2026-Link.
+Teebomben-Seite: Schritte-Karten auf hellem Grund jetzt mit dunkler Schrift statt Weiß-auf-Weiß,
+Dark-Theme-Anpassung fürs Band, Bild-Hover-Swap wie bei den Teesorten (img2 auf allen 4 Bomben,
+statische Karten + Sortiment).
+Winter Edition: Online-Türchen-Grid („Unser online Adventskalender") entfernt — der verkaufbare
+Tee-Adventskalender 2026 bleibt voll erhalten; Head/Captions/og:description/Product-Schema an den
+verbleibenden Inhalt angepasst. Cache v16 → v17.
+Validierung: 114 Checks / 0 Fehler (neu: 11 v17-Checks). Visuelle QA mit 7 Browser-Screenshots
+(light + dark, Interaktionstest Newsletter).

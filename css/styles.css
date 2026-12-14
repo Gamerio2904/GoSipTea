@@ -769,7 +769,6 @@ img.logo__mark { width: 40px; height: 40px; border-radius: 50%; object-fit: cove
   padding: 6px 14px; border-radius: 999px; background: var(--brand); color: #fff;
   font-size: 0.75rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin: 0;
 }
-.deal-card--xmas { background: var(--brand-soft); border-color: color-mix(in srgb, var(--brand) 35%, transparent); }
 .deal-card h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); margin: 0; }
 .deal-card__price { display: flex; align-items: baseline; gap: 12px; margin: 0; }
 .deal-card__price s { color: var(--ink-faint); font-size: 1.05rem; }
@@ -789,16 +788,6 @@ img.logo__mark { width: 40px; height: 40px; border-radius: 50%; object-fit: cove
 .detail-thumb.is-active { border-color: var(--brand); }
 
 /* ---------- 36. Winter Edition: Türchen-Abbildung (bewusst nicht interaktiv) */
-.doors { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; max-width: 760px; margin: 0 auto; }
-@media (max-width: 560px) { .doors { grid-template-columns: repeat(4, 1fr); } }
-.doors i {
-  aspect-ratio: 1; display: grid; place-items: center; cursor: default;
-  border-radius: 10px; background: var(--surface); border: 1.5px dashed var(--line-strong);
-  font-family: var(--font-display); font-size: 1.15rem; color: var(--ink-faint); font-style: normal;
-}
-.doors i:first-child { background: var(--brand); border-style: solid; color: #fff; }
-[data-theme="dark"] .doors i:first-child { color: #1d231e; }
-.doors-caption { text-align: center; font-size: 0.8rem; color: var(--ink-faint); margin-top: 14px; }
 
 /* ---------- 28. Toast ------------------------------------------------------------------------------------- */
 .toast {
@@ -910,3 +899,40 @@ html[data-theme="dark"] body.christmas {
 /* Mobile-Fixes GEO-Seiten: Tabelle umbrechen, Spec-Grid schrumpfen lassen */
 @media (max-width: 640px) { .tb-compare tbody th { white-space: normal; } }
 @media (max-width: 900px) { .detail__spec { grid-template-columns: repeat(3, minmax(0, 1fr)); } .detail__spec .spec-card b { font-size: 0.88rem; word-break: break-word; } }
+/* ---------- 40. Fixes v17 (Feedback 14.12.) --------------------------------------- */
+/* Hero: Tee-Finder als große grüne Pille */
+.btn--finder {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 16px;
+  background: #3e5c45; color: #fff; border-radius: 999px; padding: 17px 34px;
+  font-size: 1.06rem; font-weight: 800; letter-spacing: 0.01em;
+  box-shadow: 0 10px 26px rgba(46, 66, 52, 0.35);
+  transition: background 0.25s var(--ease), transform 0.25s var(--ease);
+}
+.btn--finder:hover { background: #2f4a38; transform: translateY(-2px); }
+.btn--finder svg { width: 18px; height: 18px; }
+[data-theme="dark"] .btn--finder { background: #2f4a38; }
+/* Newsletter-Dank erst nach Absenden (hidden nicht durch display:flex übersteuern) */
+.news__ok[hidden] { display: none; }
+/* Werte-Karten: Icon größer + mittig */
+.value-card__icon { width: 72px; height: 72px; border-radius: 20px; margin: 0 auto 18px; }
+.value-card__icon svg { width: 38px; height: 38px; }
+/* Deals: Stile getauscht — Tee-Set-Deal grün, 20%-Rabatt hellgrün */
+.deal-card--xmas { background: var(--brand); border-color: transparent; color: #fff; }
+.deal-card--xmas .deal-card__tag { background: rgba(255,255,255,0.18); color: #fff; }
+.deal-card--xmas .deal-card__text { color: rgba(255,255,255,0.87); }
+.deal-card--xmas .deal-card__price s { color: rgba(255,255,255,0.65); }
+.deal-card--xmas .deal-card__price b { color: #fff; }
+[data-theme="dark"] .deal-card--xmas { background: #3e5c45; }
+.deal-card--green { background: var(--brand-soft); border-color: color-mix(in srgb, var(--brand) 35%, transparent); }
+/* TB-Schritte auf hellem Grund (teebomben-/Detailseiten) statt Weiß-auf-Weiß */
+.tb-steps li { background: var(--brand-soft); border: 1px solid var(--line); }
+.tb-steps li b { color: var(--ink); }
+.tb-steps li p { color: var(--ink-soft); }
+.tb-band .tb-steps li { background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.16); }
+.tb-band .tb-steps li b { color: #fff; }
+.tb-band .tb-steps li p { color: rgba(255,255,255,0.8); }
+/* TB-Band im Dark-Theme: hellgrüner Hintergrund + weiße Schrift war unlesbar */
+[data-theme="dark"] .tb-band { background: #2b342c; color: var(--ink); }
+[data-theme="dark"] .tb-media__inset { border-color: rgba(43,52,44,0.92); }
+[data-theme="dark"] .tb-band .btn--light { color: #3e5c45; }
+[data-theme="dark"] .news__form .btn--light, [data-theme="dark"] .btn--light { color: #3e5c45; }
