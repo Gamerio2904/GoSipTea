@@ -193,3 +193,15 @@ Tee-Adventskalender 2026 bleibt voll erhalten; Head/Captions/og:description/Prod
 verbleibenden Inhalt angepasst. Cache v16 → v17.
 Validierung: 114 Checks / 0 Fehler (neu: 11 v17-Checks). Visuelle QA mit 7 Browser-Screenshots
 (light + dark, Interaktionstest Newsletter).
+
+## Feedback-Fixes v18 (14.12., Screenshots-Runde 2)
+
+Umbenennung: Specials-Nav, Footer, Breadcrumb und die christmas-Seite heißen jetzt „Adventskalender"
+statt „Winter Edition" (Titel/og-Title ohne Winter-Präfix, Hero-Eyebrow „Adventskalender 2026",
+Deals-Button „Adventskalender entdecken", TB-FAQ-Link, Produkt-Badge „Teil des Winter-Sortiments").
+Startseite: Teebomben-Band-Überschrift creme (#ecd9b8) statt weiß; Tee-Finder-Antwort-Buttons
+aller drei Fragen weiß mit grüner Schrift (aktiv: grüner Ring); Deal-Karten endgültig —
+Weihnachtsdeal weißes Rechteck mit grüner Schrift, Aktionsrabatt 20 % tannengrün mit weißer Schrift.
+Teebomben-Bilder: alle 8 (4 Sorten + offen/in-Tasse/spotlight) neu generiert, konsistenter
+Travertin-Studio-Look, alte Versionen in der Git-Historie. Cache v18.
+Validierung 118 Checks / 0 Fehler; 4 Browser-Screenshots (Deals, Quiz, Band, Bilder).

@@ -868,6 +868,10 @@ html[data-theme="dark"] body.christmas {
 .tb-steps li p { grid-column: 2; margin: 0; color: rgba(255,255,255,0.8); font-size: 0.92rem; line-height: 1.55; }
 .tb-cta { margin-top: 2px; }
 .tb-cards { margin-top: clamp(24px, 3.5vw, 40px); }
+/* v19: Karten im TB-Band erben sonst die helle Band-Textfarbe -> unlesbar auf hellem Karten-BG */
+.tb-cards .p-card { color: var(--ink); }
+.tb-cards .p-card__name a { color: var(--ink); }
+.tb-cards .p-card__price b { white-space: nowrap; }
 .tb-steps--detail { margin: 22px 0 6px; }
 .tb-steps__title { font-family: var(--font-display); font-weight: 600; margin: 0 0 10px; }
 
